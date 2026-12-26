@@ -138,7 +138,11 @@ limiters with bounded overshoot are industry practice. What is added here is the
 - Where the limit is plain protection and "about 5,000" is fine, what you have is enough. The rule matters where the limit is a
   promise or a cost: budgets, subscriptions, per-call billing, LLM tokens.
 
-Questions or want it run on your numbers: open an issue or DM me.
+## Use it on your system
+
+Need a limit, a budget or a stock count that stays exact across regions? I work on this for a fixed price agreed before we start.
+The first call is free: [vasilis_nasopoulos@hotmail.com](mailto:vasilis_nasopoulos@hotmail.com) · [vasilisnasopoulos.github.io](https://vasilisnasopoulos.github.io/)
+Questions: open an issue.
 
 ---
 © 2026 Vasilis Nasopoulos — text [CC BY 4.0](LICENSE) · code in `python/` [MIT](python/LICENSE)
